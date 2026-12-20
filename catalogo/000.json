@@ -1,18 +1,18 @@
 [
   {
-    "id": "550",
+    "id": "1003596",
     "tipo": "movie",
-    "titulo": "El club de la pelea",
-    "anio": "1999",
-    "voto": 8.5,
-    "poster": "https://image.tmdb.org/t/p/original/bI0BhpswEApC0B17RhLZtRVPZiQ.jpg",
-    "sinopsis": "sigue a un oficinista anónimo con insomnio crónico que, junto a un vendedor de jabón llamado Tyler Durden, arma un club clandestino de peleas a puñetazos que escala hasta convertirse en un movimiento anarquista.",
-    "url": "https://vidfast.pro/movie/550",
+    "titulo": "Avengers:Doomsday",
+    "anio": "2026",
+    "voto": 6.7,
+    "poster": "https://image.tmdb.org/t/p/original/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
+    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "url": "https://vidfast.pro/movie/1003596",
     "reproductor": "vidfast",
     "players": [
       {
         "servidor": "vidfast",
-        "url": "https://vidfast.pro/movie/550"
+        "url": "https://vidfast.pro/movie/1003596"
       }
     ]
   }
