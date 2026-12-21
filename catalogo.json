@@ -1,5 +1,42 @@
 [
   {
+    "id": "1170608",
+    "tipo": "movie",
+    "titulo": "Dune: Parte tres",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "posterError": "",
+    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "generos": [
+      "science fiction",
+      "drama",
+      "action"
+    ],
+    "director": "Denis Villeneuve",
+    "reparto": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa",
+      "Florence Pugh",
+      "Rebecca Ferguson",
+      "Isaach de Bankolé",
+      "Charlotte Rampling",
+      "Anya Taylor-Joy"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "qdfXYN5kMBY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1170608",
+    "players": [
+      {
+        "servidor": "vidfast",
+        "url": "https://playlatinsrc.co/movie/1170608"
+      }
+    ],
+    "reproductor": "vidfast"
+  },
+  {
     "id": "1003596",
     "tipo": "movie",
     "titulo": "Vengadores: Doomsday",
