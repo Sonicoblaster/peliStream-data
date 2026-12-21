@@ -1,5 +1,42 @@
 [
   {
+    "id": "1003596",
+    "tipo": "movie",
+    "titulo": "Vengadores: Doomsday",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+    "posterError": "",
+    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Joe Russo",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Pedro Pascal",
+      "Paul Rudd",
+      "Anthony Mackie",
+      "Florence Pugh",
+      "Vanessa Kirby"
+    ],
+    "duracion": "2h 45m",
+    "trailer": "kZ2Nhqkx3-I",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1003596",
+    "players": [
+      {
+        "servidor": "vidfast",
+        "url": "https://playlatinsrc.co/movie/1003596"
+      }
+    ],
+    "reproductor": "vidfast"
+  },
+  {
     "id": "107113",
     "tipo": "tv",
     "titulo": "Solo asesinatos en el edificio",
