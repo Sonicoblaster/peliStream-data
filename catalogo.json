@@ -2761,11 +2761,11 @@
     "duracion": "2h 45m",
     "trailer": "kZ2Nhqkx3-I",
     "temporadas": [],
-    "url": "https://moviedays.lat/nFTMd0",
+    "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1",
     "players": [
       {
         "servidor": "vidfast",
-        "url": "https://moviedays.lat/nFTMd0"
+        "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1"
       }
     ],
     "reproductor": "vidfast"
