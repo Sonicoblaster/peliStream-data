@@ -75,6 +75,81 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "969681",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Brand New Day",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Destin Daniel Cretton",
+    "reparto": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon",
+      "Jon Bernthal",
+      "Mark Ruffalo",
+      "Florence Pugh"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "owfWVJoxXR4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/969681",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/969681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1084244",
+    "tipo": "movie",
+    "titulo": "Toy Story 5",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "posterError": "",
+    "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "generos": [
+      "animation",
+      "family",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Andrew Stanton",
+    "reparto": [
+      "Joan Cusack",
+      "Tom Hanks",
+      "Tim Allen",
+      "Conan O'Brien",
+      "Scarlett Spears",
+      "Greta Lee",
+      "Shelby Rabara",
+      "Mykal-Michelle Harris"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "c51ND9Hdbw0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084244",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084244"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1003596",
     "tipo": "movie",
     "titulo": "Vengadores: Doomsday",
@@ -110,6 +185,1844 @@
       }
     ],
     "reproductor": "vidfast"
+  },
+  {
+    "id": "5920",
+    "tipo": "tv",
+    "titulo": "El mentalista",
+    "anio": "2008",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+    "posterError": "",
+    "sinopsis": "El mentalista es una serie policiaca americana sobre Patrick Jane, ex médium, que trabaja de asesor para la Oficina de Investigación de California (California Bureau of Investigation), usando su altamente desarrollada capacidad de observación, que anteriormente usaba para \"leer\" mentes.",
+    "generos": [
+      "crime",
+      "drama",
+      "mystery"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "CQeZ2CUDLZc",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/1/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/1/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/1/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/1/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/1/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/1/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/1/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/1/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/1/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/1/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/1/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/1/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/1/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/1/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/1/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/1/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/1/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/1/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/1/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/1/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/1/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/1/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 23,
+        "url": "https://playlatinsrc.co/serial/5920/1/23",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/2/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/2/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/2/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/2/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/2/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/2/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/2/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/2/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/2/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/2/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/2/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/2/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/2/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/2/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/2/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/2/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/2/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/2/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/2/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/2/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/2/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/2/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 23,
+        "url": "https://playlatinsrc.co/serial/5920/2/23",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/3/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/3/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/3/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/3/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/3/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/3/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/3/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/3/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/3/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/3/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/3/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/3/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/3/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/3/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/3/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/3/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/3/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/3/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/3/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/3/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/3/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/3/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 23,
+        "url": "https://playlatinsrc.co/serial/5920/3/23",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 3,
+        "episodio": 24,
+        "url": "https://playlatinsrc.co/serial/5920/3/24",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/4/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/4/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/4/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/4/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/4/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/4/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/4/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/4/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/4/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/4/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/4/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/4/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/4/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/4/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/4/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/4/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/4/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/4/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/4/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/4/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/4/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/4/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 23,
+        "url": "https://playlatinsrc.co/serial/5920/4/23",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 4,
+        "episodio": 24,
+        "url": "https://playlatinsrc.co/serial/5920/4/24",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/5/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/5/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/5/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/5/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/5/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/5/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/5/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/5/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/5/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/5/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/5/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/5/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/5/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/5/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/5/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/5/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/5/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/5/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/5/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/5/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/5/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 5,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/5/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/6/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/6/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/6/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/6/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/6/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/6/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/6/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/6/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/6/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/6/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/6/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/6/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/6/13",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 14,
+        "url": "https://playlatinsrc.co/serial/5920/6/14",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 15,
+        "url": "https://playlatinsrc.co/serial/5920/6/15",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 16,
+        "url": "https://playlatinsrc.co/serial/5920/6/16",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 17,
+        "url": "https://playlatinsrc.co/serial/5920/6/17",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 18,
+        "url": "https://playlatinsrc.co/serial/5920/6/18",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 19,
+        "url": "https://playlatinsrc.co/serial/5920/6/19",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 20,
+        "url": "https://playlatinsrc.co/serial/5920/6/20",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 21,
+        "url": "https://playlatinsrc.co/serial/5920/6/21",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 6,
+        "episodio": 22,
+        "url": "https://playlatinsrc.co/serial/5920/6/22",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/5920/7/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/5920/7/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/5920/7/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/5920/7/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/5920/7/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/5920/7/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/5920/7/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/5920/7/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/5920/7/9",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 10,
+        "url": "https://playlatinsrc.co/serial/5920/7/10",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 11,
+        "url": "https://playlatinsrc.co/serial/5920/7/11",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 12,
+        "url": "https://playlatinsrc.co/serial/5920/7/12",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 7,
+        "episodio": 13,
+        "url": "https://playlatinsrc.co/serial/5920/7/13",
+        "servidor": "playlatin"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/1",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/2",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/3",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/4",
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/5",
+        "temporada": 1,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/6",
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/7",
+        "temporada": 1,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/8",
+        "temporada": 1,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/9",
+        "temporada": 1,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/10",
+        "temporada": 1,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/11",
+        "temporada": 1,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/12",
+        "temporada": 1,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/13",
+        "temporada": 1,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/14",
+        "temporada": 1,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/15",
+        "temporada": 1,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/16",
+        "temporada": 1,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/17",
+        "temporada": 1,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/18",
+        "temporada": 1,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/19",
+        "temporada": 1,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/20",
+        "temporada": 1,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/21",
+        "temporada": 1,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/22",
+        "temporada": 1,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/1/23",
+        "temporada": 1,
+        "episodio": 23
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/1",
+        "temporada": 2,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/2",
+        "temporada": 2,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/3",
+        "temporada": 2,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/4",
+        "temporada": 2,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/5",
+        "temporada": 2,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/6",
+        "temporada": 2,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/7",
+        "temporada": 2,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/8",
+        "temporada": 2,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/9",
+        "temporada": 2,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/10",
+        "temporada": 2,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/11",
+        "temporada": 2,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/12",
+        "temporada": 2,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/13",
+        "temporada": 2,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/14",
+        "temporada": 2,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/15",
+        "temporada": 2,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/16",
+        "temporada": 2,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/17",
+        "temporada": 2,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/18",
+        "temporada": 2,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/19",
+        "temporada": 2,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/20",
+        "temporada": 2,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/21",
+        "temporada": 2,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/22",
+        "temporada": 2,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/2/23",
+        "temporada": 2,
+        "episodio": 23
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/1",
+        "temporada": 3,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/2",
+        "temporada": 3,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/3",
+        "temporada": 3,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/4",
+        "temporada": 3,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/5",
+        "temporada": 3,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/6",
+        "temporada": 3,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/7",
+        "temporada": 3,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/8",
+        "temporada": 3,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/9",
+        "temporada": 3,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/10",
+        "temporada": 3,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/11",
+        "temporada": 3,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/12",
+        "temporada": 3,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/13",
+        "temporada": 3,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/14",
+        "temporada": 3,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/15",
+        "temporada": 3,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/16",
+        "temporada": 3,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/17",
+        "temporada": 3,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/18",
+        "temporada": 3,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/19",
+        "temporada": 3,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/20",
+        "temporada": 3,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/21",
+        "temporada": 3,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/22",
+        "temporada": 3,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/23",
+        "temporada": 3,
+        "episodio": 23
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/3/24",
+        "temporada": 3,
+        "episodio": 24
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/1",
+        "temporada": 4,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/2",
+        "temporada": 4,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/3",
+        "temporada": 4,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/4",
+        "temporada": 4,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/5",
+        "temporada": 4,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/6",
+        "temporada": 4,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/7",
+        "temporada": 4,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/8",
+        "temporada": 4,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/9",
+        "temporada": 4,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/10",
+        "temporada": 4,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/11",
+        "temporada": 4,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/12",
+        "temporada": 4,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/13",
+        "temporada": 4,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/14",
+        "temporada": 4,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/15",
+        "temporada": 4,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/16",
+        "temporada": 4,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/17",
+        "temporada": 4,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/18",
+        "temporada": 4,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/19",
+        "temporada": 4,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/20",
+        "temporada": 4,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/21",
+        "temporada": 4,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/22",
+        "temporada": 4,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/23",
+        "temporada": 4,
+        "episodio": 23
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/4/24",
+        "temporada": 4,
+        "episodio": 24
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/1",
+        "temporada": 5,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/2",
+        "temporada": 5,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/3",
+        "temporada": 5,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/4",
+        "temporada": 5,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/5",
+        "temporada": 5,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/6",
+        "temporada": 5,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/7",
+        "temporada": 5,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/8",
+        "temporada": 5,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/9",
+        "temporada": 5,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/10",
+        "temporada": 5,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/11",
+        "temporada": 5,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/12",
+        "temporada": 5,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/13",
+        "temporada": 5,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/14",
+        "temporada": 5,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/15",
+        "temporada": 5,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/16",
+        "temporada": 5,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/17",
+        "temporada": 5,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/18",
+        "temporada": 5,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/19",
+        "temporada": 5,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/20",
+        "temporada": 5,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/21",
+        "temporada": 5,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/5/22",
+        "temporada": 5,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/1",
+        "temporada": 6,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/2",
+        "temporada": 6,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/3",
+        "temporada": 6,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/4",
+        "temporada": 6,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/5",
+        "temporada": 6,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/6",
+        "temporada": 6,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/7",
+        "temporada": 6,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/8",
+        "temporada": 6,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/9",
+        "temporada": 6,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/10",
+        "temporada": 6,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/11",
+        "temporada": 6,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/12",
+        "temporada": 6,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/13",
+        "temporada": 6,
+        "episodio": 13
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/14",
+        "temporada": 6,
+        "episodio": 14
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/15",
+        "temporada": 6,
+        "episodio": 15
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/16",
+        "temporada": 6,
+        "episodio": 16
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/17",
+        "temporada": 6,
+        "episodio": 17
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/18",
+        "temporada": 6,
+        "episodio": 18
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/19",
+        "temporada": 6,
+        "episodio": 19
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/20",
+        "temporada": 6,
+        "episodio": 20
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/21",
+        "temporada": 6,
+        "episodio": 21
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/6/22",
+        "temporada": 6,
+        "episodio": 22
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/1",
+        "temporada": 7,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/2",
+        "temporada": 7,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/3",
+        "temporada": 7,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/4",
+        "temporada": 7,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/5",
+        "temporada": 7,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/6",
+        "temporada": 7,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/7",
+        "temporada": 7,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/8",
+        "temporada": 7,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/9",
+        "temporada": 7,
+        "episodio": 9
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/10",
+        "temporada": 7,
+        "episodio": 10
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/11",
+        "temporada": 7,
+        "episodio": 11
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/12",
+        "temporada": 7,
+        "episodio": 12
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/5920/7/13",
+        "temporada": 7,
+        "episodio": 13
+      }
+    ],
+    "url": "https://playlatinsrc.co/serial/5920/1/1",
+    "reproductor": "playlatin"
   },
   {
     "id": "107113",
