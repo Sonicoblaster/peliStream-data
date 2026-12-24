@@ -263,6 +263,123 @@
     "reproductor": "movimaster"
   },
   {
+    "id": "675353",
+    "tipo": "movie",
+    "titulo": "Sonic 2: La película",
+    "anio": "2022",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kddCVXw7nV0Rs3Z40f0DVyxNqUJ.jpg",
+    "posterError": "",
+    "sinopsis": "Sonic disfruta de su nueva vida en Green Hills, pero está decidido a demostrar que puede convertirse en un auténtico héroe. Su oportunidad llega cuando el malvado Doctor Robotnik regresa acompañado de Knuckles, un poderoso guerrero que busca una misteriosa esmeralda capaz de destruir civilizaciones enteras. Para impedir que caiga en manos equivocadas, Sonic contará con la ayuda de su nuevo amigo Tails y juntos emprenderán una emocionante aventura alrededor del mundo. Entre peligros, desafíos y enfrentamientos, el erizo azul descubrirá el verdadero significado de la amistad, el valor y el trabajo en equipo.",
+    "generos": [
+      "action",
+      "adventure",
+      "family",
+      "comedy"
+    ],
+    "director": "Jeff Fowler",
+    "reparto": [
+      "Ben Schwartz",
+      "James Marsden",
+      "Tika Sumpter",
+      "Colleen O'Shaughnessey",
+      "Idris Elba",
+      "Jim Carrey",
+      "Natasha Rothwell",
+      "Adam Pally",
+      "Shemar Moore"
+    ],
+    "duracion": "2h 3m",
+    "trailer": "cF5uf8a2Xds",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/675353?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/675353?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "939243",
+    "tipo": "movie",
+    "titulo": "Sonic 3: La película",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4Hd5l8sdi2Fhkh34X1B1ziXsQeA.jpg",
+    "posterError": "",
+    "sinopsis": "Sonic disfruta de una vida tranquila junto a sus amigos Tom, Maddie y Tails. Sin embargo, la aparición de Shadow, un misterioso erizo de extraordinarios poderes movido por la ira y la venganza, amenaza con ponerlo todo patas arriba. Ante un enemigo más poderoso y peligroso que nunca, Sonic deberá unir fuerzas con sus inseparables compañeros y enfrentarse a una amenaza que pondrá a prueba sus habilidades, su valentía y sus principios. Una trepidante aventura llena de acción, humor y emoción en la que el erizo azul descubrirá que no todos los enemigos pueden convertirse en amigos tan fácilmente.",
+    "generos": [
+      "action",
+      "science fiction",
+      "comedy",
+      "family"
+    ],
+    "director": "Jeff Fowler",
+    "reparto": [
+      "Ben Schwartz",
+      "Jim Carrey",
+      "Keanu Reeves",
+      "Idris Elba",
+      "Colleen O'Shaughnessey",
+      "James Marsden",
+      "Tika Sumpter",
+      "Lee Majdoub",
+      "Krysten Ritter"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "TBd2xLdeNdk",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/939243?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/939243?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "454626",
+    "tipo": "movie",
+    "titulo": "Sonic: La película",
+    "anio": "2020",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jYbANSoj6qGTbDkstq9J5Vy8fRF.jpg",
+    "posterError": "",
+    "sinopsis": "Sonic, un veloz erizo azul procedente de otro mundo, llega a la Tierra buscando refugio y tratando de mantener sus poderes en secreto. Sin embargo, su tranquilidad se verá amenazada cuando el gobierno descubra su existencia y encargue al malvado Doctor Robotnik su captura. Con la ayuda de Tom Wachowski, un policía de un pequeño pueblo, Sonic deberá escapar de sus perseguidores y enfrentarse a los peligros que amenazan su libertad. Juntos vivirán una trepidante aventura llena de acción, humor y amistad, en la que el pequeño erizo descubrirá que no está tan solo como pensaba.",
+    "generos": [
+      "action",
+      "science fiction",
+      "comedy",
+      "family"
+    ],
+    "director": "Jeff Fowler",
+    "reparto": [
+      "Ben Schwartz",
+      "James Marsden",
+      "Tika Sumpter",
+      "Jim Carrey",
+      "Natasha Rothwell",
+      "Adam Pally",
+      "Neal McDonough",
+      "Lee Majdoub",
+      "Tom Butler"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "XPqAai3WBag",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/454626?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/454626?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
     "id": "969681",
     "tipo": "movie",
     "titulo": "Spider-Man: Brand New Day",
@@ -336,6 +453,231 @@
       }
     ],
     "reproductor": "playlatin"
+  },
+  {
+    "id": "1858",
+    "tipo": "movie",
+    "titulo": "Transformers",
+    "anio": "2007",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qJum5ArxWCquaDmK0OXDKecRIeq.jpg",
+    "posterError": "",
+    "sinopsis": "Dos razas de robots extraterrestres transformables (los villanos \"decepticons\" y los amistosos \"autobots\") llegan a la Tierra en busca de una misteriosa fuente de poder. En la guerra que estalla entre las dos razas, los hombres toman partido por los \"autobots\". Sam Witwicky (Shia LaBeouf), un avispado adolescente, que sólo desea conquistar a la bella Mikaela (Megan Fox), se convierte en la clave de una guerra que puede destruir a la humanidad.",
+    "generos": [
+      "adventure",
+      "science fiction",
+      "action"
+    ],
+    "director": "Michael Bay",
+    "reparto": [
+      "Shia LaBeouf",
+      "Megan Fox",
+      "Mark Ryan",
+      "Peter Cullen",
+      "Hugo Weaving",
+      "Josh Duhamel",
+      "Tyrese Gibson",
+      "Charlie Adler",
+      "Rachael Taylor"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "CbX_SIz_9fk",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/1858?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/1858?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "667538",
+    "tipo": "movie",
+    "titulo": "Transformers: El despertar de las bestias",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/peIB7KBBrqW0JsCLQBt9ChEtZ7m.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando surge una nueva amenaza capaz de destruir todo el planeta, Optimus Prime y los Autobots deben unirse a una poderosa facción conocida como los Maximals. Con el destino de la humanidad en juego, los humanos Noah y Elena harán lo que sea necesario para ayudar a los Transformers mientras se involucran en la batalla final para salvar la Tierra.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Steven Caple Jr.",
+    "reparto": [
+      "Anthony Ramos",
+      "Dominique Fishback",
+      "Peter Cullen",
+      "Ron Perlman",
+      "Peter Dinklage",
+      "Michelle Yeoh",
+      "Pete Davidson",
+      "Liza Koshy"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "lLVmLJdRZJQ",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/667538?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/667538?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "38356",
+    "tipo": "movie",
+    "titulo": "Transformers: El lado oscuro de la Luna",
+    "anio": "2011",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fMqXNNgzTaxalU1ve9KevpELiGe.jpg",
+    "posterError": "",
+    "sinopsis": "En esta tercera entrega de la saga Transformers, los Autobots y los Decepticons se ven envueltos en una peligrosa carrera espacial en la Tierra entre Estados Unidos y Rusia, donde un acontecimiento amenaza con provocar una guerra tan grande que ni los propios transformers puede que sean capaces de salvar nuestro planeta. Y una vez más, como casi siempre, Sam Witwicky se encuentra involuntariamente en medio del conflicto.",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Michael Bay",
+    "reparto": [
+      "Shia LaBeouf",
+      "Rosie Huntington-Whiteley",
+      "Peter Cullen",
+      "Leonard Nimoy",
+      "John Turturro",
+      "Frances McDormand",
+      "Josh Duhamel",
+      "Tyrese Gibson"
+    ],
+    "duracion": "2h 34m",
+    "trailer": "XeUtb5L9iNE",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/38356?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/38356?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "335988",
+    "tipo": "movie",
+    "titulo": "Transformers: El último caballero",
+    "anio": "2017",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mXEBnMqFwTJCrddVhknCH9fq3fB.jpg",
+    "posterError": "",
+    "sinopsis": "Dos especies en guerra: una de carne y hueso, la otra de metal. El Último Caballero rompe con el mito original de la franquicia de Transformers y redefine lo que significa ser un héroe. Humanos y Transformers están en guerra y Optimus Prime se ha ido. La llave para salvar nuestro futuro está enterrada en los secretos del pasado, en la historia oculta de los Transformers en la Tierra. Salvar a nuestro mundo está en manos de una alianza única: Cade Yeager, Bumblebee, un Lord británico y una profesora de la Universidad de Oxford . Hay un momento en la vida de todo ser humano en la que recibimos el llamado para hacer la diferencia.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Michael Bay",
+    "reparto": [
+      "Mark Wahlberg",
+      "Laura Haddock",
+      "Peter Cullen",
+      "Anthony Hopkins",
+      "Erik Aadahl",
+      "Josh Duhamel",
+      "Gemma Chan",
+      "Jim Carter",
+      "Santiago Cabrera"
+    ],
+    "duracion": "2h 34m",
+    "trailer": "4FU4Egle4Nk",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/335988?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/335988?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "91314",
+    "tipo": "movie",
+    "titulo": "Transformers: La era de la extinción",
+    "anio": "2014",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/owqV5Qo2DMMomfB1fS6xYWv3yEh.jpg",
+    "posterError": "",
+    "sinopsis": "Han pasado cuatro años desde la tragedia de Chicago y la humanidad sigue reparando los destrozos, pero tanto los Autobots como los Decepticons han desaparecido de la faz de la Tierra. Ahora el Gobierno de los Estados Unidos está utilizando la tecnología rescatada en el asedio de Chicago para desarrollar sus propios Transformers. Al frente del proyecto está Joshua Joyce, un arrogante diseñador que piensa que los Autobots son \"basura tecnológica\" y se cree capaz de fabricar unos robots infinitamente más avanzados. Mientras tanto, Cade Yeager, un mécánico inventor, encuentra un Marmon semi-trailer. Al intentar repararlo, descubre que el camión no solo era un Transformer, sino también el mismísimo Optimus Prime, líder de los Autobots. Lo que Cade ignora son las consecuencias que pueden derivarse de este hallazgo.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Michael Bay",
+    "reparto": [
+      "Mark Wahlberg",
+      "Peter Cullen",
+      "Stanley Tucci",
+      "Kelsey Grammer",
+      "Nicola Peltz Beckham",
+      "Jack Reynor",
+      "Frank Welker",
+      "Sophia Myles"
+    ],
+    "duracion": "2h 45m",
+    "trailer": "ubGpDoyJvmI",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/91314?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/91314?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "8373",
+    "tipo": "movie",
+    "titulo": "Transformers: La venganza de los caídos",
+    "anio": "2009",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qzEIlhHivIcpKhKVOkb61eBz2Mv.jpg",
+    "posterError": "",
+    "sinopsis": "Dos años después de derrotar a los Decepticons, las vidas de Sam y los Autobots han cambiado mucho. Mientras Sam se prepara para ir a la universidad, sus amigos robots se han integrado en una fuerza de élite que captura a enemigos renegados. Pero todo cambia con la llegada de un malvado enemigo que, con un enrevesado plan, planea un nuevo alzamiento de los Decepticons. La humanidad vuelve a estar en peligro, y Sam y los Autobots tendrán que formar una vez más equipo para salvarla.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Michael Bay",
+    "reparto": [
+      "Shia LaBeouf",
+      "Megan Fox",
+      "Peter Cullen",
+      "Hugo Weaving",
+      "Tony Todd",
+      "Josh Duhamel",
+      "Tyrese Gibson",
+      "John Turturro",
+      "Ramón Rodríguez"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "ePRrWxFDcXI",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/8373?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/8373?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
   },
   {
     "id": "1003596",
