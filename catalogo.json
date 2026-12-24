@@ -1,192 +1,5 @@
 [
   {
-    "id": "1170608",
-    "tipo": "movie",
-    "titulo": "Dune: Parte tres",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-    "posterError": "",
-    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-    "generos": [
-      "science fiction",
-      "drama",
-      "action"
-    ],
-    "director": "Denis Villeneuve",
-    "reparto": [
-      "Timothée Chalamet",
-      "Zendaya",
-      "Jason Momoa",
-      "Florence Pugh",
-      "Rebecca Ferguson",
-      "Isaach de Bankolé",
-      "Charlotte Rampling",
-      "Anya Taylor-Joy"
-    ],
-    "duracion": "2h 30m",
-    "trailer": "qdfXYN5kMBY",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1170608",
-    "players": [
-      {
-        "servidor": "vidfast",
-        "url": "https://playlatinsrc.co/movie/1170608"
-      }
-    ],
-    "reproductor": "vidfast"
-  },
-  {
-    "id": "1137888",
-    "tipo": "movie",
-    "titulo": "En busca del saco mágico",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-    "posterError": "",
-    "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-    "generos": [
-      "family",
-      "comedy",
-      "action",
-      "fantasy"
-    ],
-    "director": "Adam Shankman",
-    "reparto": [
-      "Alan Ritchson",
-      "Arnold Schwarzenegger",
-      "Awkwafina",
-      "Michael Cyril Creighton",
-      "Liza Koshy",
-      "Kyle Mooney",
-      "Berkeley James",
-      "Jesmille Darbouze"
-    ],
-    "duracion": "1h 54m",
-    "trailer": "PEVkJHLq4rQ",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1137888",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1137888"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "969681",
-    "tipo": "movie",
-    "titulo": "Spider-Man: Brand New Day",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-    "posterError": "",
-    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
-    "generos": [
-      "science fiction",
-      "action",
-      "adventure"
-    ],
-    "director": "Destin Daniel Cretton",
-    "reparto": [
-      "Tom Holland",
-      "Sadie Sink",
-      "Tramell Tillman",
-      "Zendaya",
-      "Jacob Batalon",
-      "Jon Bernthal",
-      "Mark Ruffalo",
-      "Florence Pugh"
-    ],
-    "duracion": "2h 25m",
-    "trailer": "owfWVJoxXR4",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/969681",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/969681"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1084244",
-    "tipo": "movie",
-    "titulo": "Toy Story 5",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-    "posterError": "",
-    "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
-    "generos": [
-      "animation",
-      "family",
-      "comedy",
-      "adventure"
-    ],
-    "director": "Andrew Stanton",
-    "reparto": [
-      "Joan Cusack",
-      "Tom Hanks",
-      "Tim Allen",
-      "Conan O'Brien",
-      "Scarlett Spears",
-      "Greta Lee",
-      "Shelby Rabara",
-      "Mykal-Michelle Harris"
-    ],
-    "duracion": "1h 42m",
-    "trailer": "c51ND9Hdbw0",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1084244",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1084244"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1003596",
-    "tipo": "movie",
-    "titulo": "Vengadores: Doomsday",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-    "posterError": "",
-    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-    "generos": [
-      "science fiction",
-      "action",
-      "adventure"
-    ],
-    "director": "Joe Russo",
-    "reparto": [
-      "Robert Downey Jr.",
-      "Chris Evans",
-      "Chris Hemsworth",
-      "Pedro Pascal",
-      "Paul Rudd",
-      "Anthony Mackie",
-      "Florence Pugh",
-      "Vanessa Kirby"
-    ],
-    "duracion": "2h 45m",
-    "trailer": "kZ2Nhqkx3-I",
-    "temporadas": [],
-    "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1",
-    "players": [
-      {
-        "servidor": "vidfast",
-        "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1"
-      }
-    ],
-    "reproductor": "vidfast"
-  },
-  {
     "id": "61811",
     "tipo": "tv",
     "titulo": "CSI: Cyber",
@@ -9830,6 +9643,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1170608",
+    "tipo": "movie",
+    "titulo": "Dune: Parte tres",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "posterError": "",
+    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "generos": [
+      "science fiction",
+      "drama",
+      "action"
+    ],
+    "director": "Denis Villeneuve",
+    "reparto": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa",
+      "Florence Pugh",
+      "Rebecca Ferguson",
+      "Isaach de Bankolé",
+      "Charlotte Rampling",
+      "Anya Taylor-Joy"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "qdfXYN5kMBY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1170608",
+    "players": [
+      {
+        "servidor": "vidfast",
+        "url": "https://playlatinsrc.co/movie/1170608"
+      }
+    ],
+    "reproductor": "vidfast"
+  },
+  {
     "id": "5920",
     "tipo": "tv",
     "titulo": "El mentalista",
@@ -11668,6 +11518,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1137888",
+    "tipo": "movie",
+    "titulo": "En busca del saco mágico",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+    "generos": [
+      "family",
+      "comedy",
+      "action",
+      "fantasy"
+    ],
+    "director": "Adam Shankman",
+    "reparto": [
+      "Alan Ritchson",
+      "Arnold Schwarzenegger",
+      "Awkwafina",
+      "Michael Cyril Creighton",
+      "Liza Koshy",
+      "Kyle Mooney",
+      "Berkeley James",
+      "Jesmille Darbouze"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "PEVkJHLq4rQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1137888",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1137888"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "107113",
     "tipo": "tv",
     "titulo": "Solo asesinatos en el edificio",
@@ -12414,9 +12302,46 @@
     "reproductor": "vidfast"
   },
   {
+    "id": "969681",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Brand New Day",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Destin Daniel Cretton",
+    "reparto": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon",
+      "Jon Bernthal",
+      "Mark Ruffalo",
+      "Florence Pugh"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "owfWVJoxXR4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/969681",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/969681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "247732",
     "tipo": "tv",
-    "titulo": "Temporada 1",
+    "titulo": "NCIS: Tony & Ziva",
     "anio": "2025",
     "voto": "",
     "poster": "https://media.themoviedb.org/t/p/w500/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
@@ -12558,5 +12483,80 @@
     ],
     "url": "https://playlatinsrc.co/serial/247732/1/1",
     "reproductor": "playlatin"
+  },
+  {
+    "id": "1084244",
+    "tipo": "movie",
+    "titulo": "Toy Story 5",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "posterError": "",
+    "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "generos": [
+      "animation",
+      "family",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Andrew Stanton",
+    "reparto": [
+      "Joan Cusack",
+      "Tom Hanks",
+      "Tim Allen",
+      "Conan O'Brien",
+      "Scarlett Spears",
+      "Greta Lee",
+      "Shelby Rabara",
+      "Mykal-Michelle Harris"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "c51ND9Hdbw0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084244",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084244"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1003596",
+    "tipo": "movie",
+    "titulo": "Vengadores: Doomsday",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+    "posterError": "",
+    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Joe Russo",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Pedro Pascal",
+      "Paul Rudd",
+      "Anthony Mackie",
+      "Florence Pugh",
+      "Vanessa Kirby"
+    ],
+    "duracion": "2h 45m",
+    "trailer": "kZ2Nhqkx3-I",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1",
+    "players": [
+      {
+        "servidor": "vidfast",
+        "url": "https://api.moviemaster.lat/e/movie/1003596?color=0ea5e9&autoplay=1"
+      }
+    ],
+    "reproductor": "vidfast"
   }
 ]
