@@ -300,6 +300,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1184918",
+    "tipo": "movie",
+    "titulo": "Robot salvaje",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/a0a7RC01aTa7pOnskgJb3mCD2Ba.jpg",
+    "posterError": "",
+    "sinopsis": "Esta aventura épica cuenta la historia de una robot, Rozzum 7-1-3-4, \"Roz\" para abreviar, que naufraga en una isla inhabitada y debe aprender a adaptarse a los entornos rigurosos construyendo relaciones con los animales de la isla y convirtiéndose en la madre adoptiva de una cría de ganso huérfana.",
+    "generos": [
+      "family",
+      "animation",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Chris Sanders",
+    "reparto": [
+      "Lupita Nyong'o",
+      "Pedro Pascal",
+      "Kit Connor",
+      "Bill Nighy",
+      "Stephanie Hsu",
+      "Matt Berry",
+      "Ving Rhames",
+      "Mark Hamill",
+      "Catherine O'Hara"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "4zWux-Bqt40",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1184918",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1184918"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "675353",
     "tipo": "movie",
     "titulo": "Sonic 2: La película",
@@ -449,6 +488,239 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/969681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "502356",
+    "tipo": "movie",
+    "titulo": "Super Mario Bros: La película",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5AIZhT8vwdut7ILImXk0bfRPbaX.jpg",
+    "posterError": "",
+    "sinopsis": "Mientras trabajan en una avería subterránea, los fontaneros de Brooklyn, Mario y su hermano Luigi, viajan por una misteriosa tubería hasta un nuevo mundo mágico. Pero, cuando los hermanos se separan, Mario deberá emprender una épica misión para encontrar a Luigi. Con la ayuda del champiñón local Toad y unas cuantas nociones de combate de la guerrera líder del Reino Champiñón, la princesa Peach, Mario descubre todo el poder que alberga en su interior.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy",
+      "animation"
+    ],
+    "director": "Aaron Horvath",
+    "reparto": [
+      "Chris Pratt",
+      "Anya Taylor-Joy",
+      "Charlie Day",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Seth Rogen",
+      "Fred Armisen",
+      "Sebastian Maniscalco"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "uSDMbe64zTg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/502356",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/502356"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1226863",
+    "tipo": "movie",
+    "titulo": "Super Mario Galaxy la película",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/cyrJXK2w5JMV1fpoOnkH17sjUBk.jpg",
+    "posterError": "",
+    "sinopsis": "Tras encontrar su lugar en el Reino Champiñón, Mario y Luigi disfrutan de una tranquila vida junto a la princesa Peach y sus amigos. Sin embargo, una misteriosa llamada de auxilio relacionada con el pasado secreto de Peach los llevará a embarcarse en una nueva aventura mucho más peligrosa de lo esperado. Junto a sus inseparables aliados, los hermanos deberán recorrer mundos desconocidos y galaxias lejanas, donde conocerán nuevos personajes y se enfrentarán a amenazas que ponen en peligro el equilibrio de varios universos. Una emocionante aventura llena de acción, humor y sorpresas en la que la valentía, la amistad y el trabajo en equipo serán fundamentales para salvarlo todo.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy",
+      "animation"
+    ],
+    "director": "Michael Jelenic",
+    "reparto": [
+      "Chris Pratt",
+      "Charlie Day",
+      "Anya Taylor-Joy",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Benny Safdie",
+      "Donald Glover",
+      "Glen Powell",
+      "Brie Larson"
+    ],
+    "duracion": "1h 38m",
+    "trailer": "Hz57G2KaAp8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1226863",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1226863"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "862",
+    "tipo": "movie",
+    "titulo": "Toy Story",
+    "anio": "1995",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jvn7wy3RSNEXnFSXLpH2of2LcV6.jpg",
+    "posterError": "",
+    "sinopsis": "Los juguetes de Andy, un niño de seis años, temen que haya llegado su hora y que un nuevo regalo de cumpleaños les sustituya en el corazón de su dueño. Woody, un vaquero que ha sido hasta ahora el juguete favorito de Andy, trata de tranquilizarlos hasta que aparece Buzz Lightyear, un héroe espacial dotado de todo tipo de avances tecnológicos. Woody es relegado a un segundo plano, pero su constante rivalidad se transformará en una gran amistad cuando ambos se pierden en la ciudad sin saber cómo volver a casa.",
+    "generos": [
+      "family",
+      "comedy",
+      "animation",
+      "adventure"
+    ],
+    "director": "John Lasseter",
+    "reparto": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Don Rickles",
+      "Jim Varney",
+      "Wallace Shawn",
+      "John Ratzenberger",
+      "Annie Potts",
+      "John Morris",
+      "Erik von Detten"
+    ],
+    "duracion": "1h 17m",
+    "trailer": "CxwTLktovTU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/862",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/862"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "863",
+    "tipo": "movie",
+    "titulo": "Toy Story 2: Los juguetes vuelven a la carga",
+    "anio": "1999",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8OTDKkJv2jXg5ZHKazFxBAttKkR.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Andy se va de campamento dejando solos a los juguetes, Al McWhiggin, un compulsivo coleccionista de juguetes valiosos, secuestra a Woody. Buzz Lightyear y el resto de los juguetes de Andy deberán actuar con rapidez para rescatarlo, poniéndose al frente de una operación de rescate durante la cual se enfrentarán a múltiples peligros y divertidas situaciones.",
+    "generos": [
+      "animation",
+      "comedy",
+      "family"
+    ],
+    "director": "John Lasseter",
+    "reparto": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Joan Cusack",
+      "Kelsey Grammer",
+      "Don Rickles",
+      "Jim Varney",
+      "Wallace Shawn",
+      "John Ratzenberger",
+      "Annie Potts"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "qHo5y0FFBuE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/863",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/863"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "10193",
+    "tipo": "movie",
+    "titulo": "Toy Story 3",
+    "anio": "2010",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yBSISwqix2z0JiwIrM3r6fiI6Cm.jpg",
+    "posterError": "",
+    "sinopsis": "Sabiendo que su dueño Andy, que ya no es un niño, se prepara para ir a la universidad, el vaquero Woody, el astronauta Buzz y el resto de sus amigos juguetes comienzan a preocuparse ante su incierto futuro. Efectivamente todos acaban en una guardería, donde por ejemplo la muñeca Barbie conocerá al guapo Ken. Esta reunión de nuestros amigos con otros nuevos juguetes no será sino el inicio de un montón de trepidantes y divertidas aventuras.",
+    "generos": [
+      "animation",
+      "family",
+      "comedy"
+    ],
+    "director": "Lee Unkrich",
+    "reparto": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Joan Cusack",
+      "Don Rickles",
+      "Wallace Shawn",
+      "John Ratzenberger",
+      "Estelle Harris",
+      "Blake Clark",
+      "Jeff Pidgeon"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "xkPhZHt5TKM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/10193",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/10193"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "301528",
+    "tipo": "movie",
+    "titulo": "Toy Story 4",
+    "anio": "2019",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg",
+    "posterError": "",
+    "sinopsis": "Woody siempre ha tenido claro cuál es su labor en el mundo y cuál es su prioridad: cuidar a su dueño, ya sea Andy o Bonnie. Sin embargo, Woody descubrirá lo grande que puede ser el mundo para un juguete cuando Forky se convierta en su nuevo compañero de habitación. Los juguetes se embarcarán en una aventura de la que no se olvidarán jamás.",
+    "generos": [
+      "family",
+      "comedy",
+      "animation",
+      "adventure"
+    ],
+    "director": "Josh Cooley",
+    "reparto": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Annie Potts",
+      "Tony Hale",
+      "Keegan-Michael Key",
+      "Madeleine McGraw",
+      "Christina Hendricks",
+      "Jordan Peele",
+      "Keanu Reeves"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "hnl5hQaMpks",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/301528",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/301528"
       }
     ],
     "reproductor": "playlatin"
