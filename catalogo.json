@@ -1,5 +1,116 @@
 [
   {
+    "id": "291805",
+    "tipo": "movie",
+    "titulo": "Ahora me ves 2",
+    "anio": "2016",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pjGt13AXXTLxvkmdF6SpA1feFOw.jpg",
+    "posterError": "",
+    "sinopsis": "Un año después de despistar al FBI y conseguir la admiración del público con sus espectáculos mentales, los cuatro jinetes vuelven a la luz pública, pero un nuevo enemigo se propone arruinar su golpe más espectacular y peligroso hasta la fecha.",
+    "generos": [
+      "crime",
+      "thriller"
+    ],
+    "director": "Jon M. Chu",
+    "reparto": [
+      "Jesse Eisenberg",
+      "Mark Ruffalo",
+      "Woody Harrelson",
+      "Dave Franco",
+      "Daniel Radcliffe",
+      "Lizzy Caplan",
+      "Morgan Freeman",
+      "Jay Chou",
+      "Sanaa Lathan"
+    ],
+    "duracion": "2h 9m",
+    "trailer": "KOzG9YQoE0c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/291805",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/291805"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "425274",
+    "tipo": "movie",
+    "titulo": "Ahora me ves 3",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/Aspr0HcItNVbgLC8cV0ZAO0EBcc.jpg",
+    "posterError": "",
+    "sinopsis": "Los Cuatro Jinetes regresan junto a una nueva generación de ilusionistas en una extraordinaria aventura que contiene giros asombrosos, sorpresas alucinantes y trucos de magia nunca vistos en la gran pantalla.",
+    "generos": [
+      "crime",
+      "thriller"
+    ],
+    "director": "Ruben Fleischer",
+    "reparto": [
+      "Jesse Eisenberg",
+      "Dominic Sessa",
+      "Ariana Greenblatt",
+      "Justice Smith",
+      "Rosamund Pike",
+      "Woody Harrelson",
+      "Dave Franco",
+      "Isla Fisher",
+      "Lizzy Caplan"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "mv3aMnsqfsE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/425274",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/425274"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "75656",
+    "tipo": "movie",
+    "titulo": "Ahora me ves…",
+    "anio": "2013",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iN3fPrPLozgPDrHO1IILh1Cx0C3.jpg",
+    "posterError": "",
+    "sinopsis": "Un equipo del FBI debe enfrentarse a una banda de criminales expertos en magia. Ellos son 'los cuatro jinetes', un grupo formado por los mejores ilusionistas del mundo, dedicado a realizar grandes robos contra hombres de negocios corruptos. Su gran golpe es pasar desapercibidos para hacer llover el dinero robado a su público. En un mundo de magia y espectáculo, nada es lo que parece.",
+    "generos": [
+      "thriller",
+      "crime"
+    ],
+    "director": "Louis Leterrier",
+    "reparto": [
+      "Jesse Eisenberg",
+      "Woody Harrelson",
+      "Isla Fisher",
+      "Dave Franco",
+      "Mark Ruffalo",
+      "Mélanie Laurent",
+      "Morgan Freeman",
+      "Michael Caine",
+      "Michael Kelly"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "EUWAvl9lUjQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/75656",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/75656"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "10191",
     "tipo": "movie",
     "titulo": "Cómo entrenar a tu dragón",
@@ -153,6 +264,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1204680",
+    "tipo": "movie",
+    "titulo": "Coyote vs. Acme",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vWFz9spZFBkJvForuYrKK2ntOLB.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que todos los productos fabricados por ACME Corporation le salgan mal a Wile E. Coyote, en su persecución del Correcaminos, contrata a un abogado humano igualmente desafortunado para demandar a la empresa. Cuando el abogado de Wile E. descubre que el intimidante jefe de su antiguo bufete es el director general de ACME, se une a Wile E. para ganar el juicio contra él.",
+    "generos": [
+      "comedy",
+      "adventure",
+      "family",
+      "animation"
+    ],
+    "director": "David Green",
+    "reparto": [
+      "Will Forte",
+      "Lana Condor",
+      "John Cena",
+      "Tone Bell",
+      "Martha Kelly",
+      "Luis Guzmán",
+      "P.J. Byrne",
+      "John Early",
+      "Nancy Linehan Charles"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "WQRoa6l4bwI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1204680",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1204680"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1170608",
     "tipo": "movie",
     "titulo": "Dune: Parte tres",
@@ -188,6 +338,80 @@
       }
     ],
     "reproductor": "vidfast"
+  },
+  {
+    "id": "350",
+    "tipo": "movie",
+    "titulo": "El diablo viste de Prada",
+    "anio": "2006",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gvBvYFS9LVeukBYcdBX2HJZN4DL.jpg",
+    "posterError": "",
+    "sinopsis": "En el vertiginoso mundo de la moda en Nueva York, la revista 'Runway' es el Santo Grial. Dirigida con puño de hierro y elegante manicura por Miranda Priestly, trabajar en ella es un temible reto para todo aquel que quiera triunfar en ese mundo. Hacerlo como ayudante de Miranda podría abrirle cualquier puerta a Andy Sachs, recientemente graduada. Pero ella es una chica que destaca por su desaliño dentro del pequeño ejército de guapísimas redactoras de la revista. Andy comprende muy pronto que para triunfar en ese negocio va a necesitar algo más que iniciativa y determinación. Y la prueba definitiva está delante de ella, vestida de Prada de pies a cabeza.",
+    "generos": [
+      "drama",
+      "comedy"
+    ],
+    "director": "David Frankel",
+    "reparto": [
+      "Meryl Streep",
+      "Anne Hathaway",
+      "Emily Blunt",
+      "Stanley Tucci",
+      "Simon Baker",
+      "Adrian Grenier",
+      "Tracie Thoms",
+      "Rich Sommer",
+      "Daniel Sunjata"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "bb3NblYZwQU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/350",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/350"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1314481",
+    "tipo": "movie",
+    "titulo": "El diablo viste de Prada 2",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sz687EF7yJMS4VNEdHKT9ebkhA9.jpg",
+    "posterError": "",
+    "sinopsis": "Sigue la lucha de Miranda Priestly contra Emily Charlton, su exasistente convertida en ejecutiva rival, mientras compiten por los ingresos por publicidad en medio de la decadencia de los medios impresos y Miranda se acerca a la jubilación.",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "David Frankel",
+    "reparto": [
+      "Anne Hathaway",
+      "Meryl Streep",
+      "Emily Blunt",
+      "Stanley Tucci",
+      "Kenneth Branagh",
+      "Justin Theroux",
+      "Lucy Liu",
+      "Tracie Thoms",
+      "Tibor Feldman"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "GJ-9GKU0twI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1314481",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1314481"
+      }
+    ],
+    "reproductor": "playlatin"
   },
   {
     "id": "1137888",
@@ -416,6 +640,44 @@
     "reproductor": "movimaster"
   },
   {
+    "id": "211672",
+    "tipo": "movie",
+    "titulo": "Los minions",
+    "anio": "2015",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/nmqLwaTfgyWLQWbYd82w159cAqJ.jpg",
+    "posterError": "",
+    "sinopsis": "Los minions empezaron siendo organismos amarillos unicelulares que evolucionaron a través del tiempo, poniéndose siempre al servicio de los amos más despreciables. Ante su incapacidad para mantener a esos amos – desde el T. Rex a Napoleón –, los minions acaban encontrándose solos y caen en una profunda depresión. Sin embargo, uno de ellos, tiene un plan. Emprende un emocionante viaje para conseguir una jefa a quien servir, la terrible Scarlet Overkill. Pasarán de la helada Antártida, a la ciudad de Nueva York (Estados Unidos) en la década de 1960 para acabar en Londres (Reino Unido), donde deberán enfrentarse al mayor reto hasta la fecha: salvar a la raza ninion de la aniquilación.",
+    "generos": [
+      "family",
+      "animation",
+      "adventure",
+      "comedy"
+    ],
+    "director": "Kyle Balda",
+    "reparto": [
+      "Pierre Coffin",
+      "Sandra Bullock",
+      "Jon Hamm",
+      "Michael Keaton",
+      "Allison Janney",
+      "Steve Coogan",
+      "Jennifer Saunders",
+      "Geoffrey Rush"
+    ],
+    "duracion": "1h 31m",
+    "trailer": "P9-FCC6I7u0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/211672",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/211672"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "24428",
     "tipo": "movie",
     "titulo": "Los Vengadores",
@@ -448,6 +710,84 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/24428"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1315772",
+    "tipo": "movie",
+    "titulo": "Minions & Monsters",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tQ8CR2Xuokcg8Pp2R7KDTA5N683.jpg",
+    "posterError": "",
+    "sinopsis": "Narra la historia de cómo los minions conquistaron la industria de Hollywood, se convirtieron en estrellas de cine, lo perdieron todo, desataron monstruos en el mundo y luego se unieron para intentar salvar al planeta del caos que acababan de crear.",
+    "generos": [
+      "adventure",
+      "animation",
+      "comedy",
+      "family",
+      "fantasy"
+    ],
+    "director": "Pierre Coffin",
+    "reparto": [
+      "Pierre Coffin",
+      "Trey Parker",
+      "Christoph Waltz",
+      "Allison Janney",
+      "Jesse Eisenberg",
+      "Jeff Bridges",
+      "Zoey Deutch",
+      "Bobby Moynihan"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "ZSdOwt-G49w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1315772",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1315772"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "438148",
+    "tipo": "movie",
+    "titulo": "Minions: El origen de Gru",
+    "anio": "2022",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fzwG3cukayxKpCK0lqS1jkSBqJk.jpg",
+    "posterError": "",
+    "sinopsis": "En la década de 1970, Gru crece siendo un gran admirador de \"Los salvajes seis\", un supergrupo de villanos. Para demostrarles que puede ser malvado, diseña un plan con la esperanza de formar parte de la banda.",
+    "generos": [
+      "animation",
+      "comedy",
+      "crime",
+      "science fiction",
+      "family"
+    ],
+    "director": "Kyle Balda",
+    "reparto": [
+      "Steve Carell",
+      "Pierre Coffin",
+      "Alan Arkin",
+      "Taraji P. Henson",
+      "Michelle Yeoh",
+      "Julie Andrews",
+      "Russell Brand",
+      "Jean-Claude Van Damme"
+    ],
+    "duracion": "1h 27m",
+    "trailer": "EgXQmSW16YY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/438148",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/438148"
       }
     ],
     "reproductor": "playlatin"
