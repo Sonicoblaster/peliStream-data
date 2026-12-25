@@ -1,5 +1,158 @@
 [
   {
+    "id": "10191",
+    "tipo": "movie",
+    "titulo": "Cómo entrenar a tu dragón",
+    "anio": "2010",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vUF9bN3pT99IgdRMSInG0YSqPCN.jpg",
+    "posterError": "",
+    "sinopsis": "Ambientada en el mítico mundo de los rudos vikingos y los dragones salvajes, y basada en el libro infantil de Cressida Cowell, esta comedia de acción narra la historia de Hipo, un vikingo adolescente que no encaja exactamente en la antiquísima reputación de su tribu como cazadores de dragones. El mundo de Hipo se trastoca al encontrar a un dragón que le desafía a él y a sus compañeros vikingos, a ver el mundo desde un punto de vista totalmente diferente.",
+    "generos": [
+      "fantasy",
+      "adventure",
+      "animation",
+      "family"
+    ],
+    "director": "Dean DeBlois",
+    "reparto": [
+      "Jay Baruchel",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "America Ferrera",
+      "Jonah Hill",
+      "Christopher Mintz-Plasse",
+      "T.J. Miller",
+      "Kristen Wiig"
+    ],
+    "duracion": "1h 38m",
+    "trailer": "-k5ve8onP1M",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/10191",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/10191"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1087192",
+    "tipo": "movie",
+    "titulo": "Cómo entrenar a tu dragón",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+    "posterError": "",
+    "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+    "generos": [
+      "fantasy",
+      "family",
+      "action",
+      "adventure"
+    ],
+    "director": "Dean DeBlois",
+    "reparto": [
+      "Mason Thames",
+      "Nico Parker",
+      "Gerard Butler",
+      "Nick Frost",
+      "Gabriel Howell",
+      "Julian Dennison",
+      "Bronwyn James",
+      "Harry Trevaldwyn",
+      "Murray McArthur"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "EQZ2goKveoQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1087192",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1087192"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "82702",
+    "tipo": "movie",
+    "titulo": "Cómo entrenar a tu dragón 2",
+    "anio": "2014",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bXcRw7FL8QzUZOvY2fZdwDv5ymQ.jpg",
+    "posterError": "",
+    "sinopsis": "Han pasado cinco años desde que Hipo empezó a entrenar a su dragón, rompiendo la tradición vikinga de cazarlos. Astrid y el resto de la pandilla han conseguido difundir en la isla un nuevo deporte: las carreras de dragones. Mientras realizan una carrera, atraviesan los cielos llegando a territorios inhóspitos, donde nadie antes ha estado. Durante un viaje descubren una cueva cubierta de hielo que resulta ser el refugio de cientos de dragones salvajes, a los que cuida un misterioso guardián. Hipo y los suyos se unen al guardián para proteger a los dragones de las fuerzas malignas que quieren acabar con ellos.",
+    "generos": [
+      "fantasy",
+      "action",
+      "adventure",
+      "animation",
+      "family"
+    ],
+    "director": "Dean DeBlois",
+    "reparto": [
+      "Jay Baruchel",
+      "Cate Blanchett",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "America Ferrera",
+      "Jonah Hill",
+      "Christopher Mintz-Plasse",
+      "T.J. Miller"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "Ag_fkJsqlNY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/82702",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/82702"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "166428",
+    "tipo": "movie",
+    "titulo": "Cómo entrenar a tu dragón 3",
+    "anio": "2019",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rhnoAReqO3Xoe6GbJhT3409lnq8.jpg",
+    "posterError": "",
+    "sinopsis": "Lo que comenzó como la inesperada amistad entre un joven vikingo y un temible dragón, Furia Nocturna, se ha convertido en una épica trilogía que ha recorrido sus vidas. En esta nueva entrega, Hipo y Desdentao descubrirán finalmente su verdadero destino: para uno, gobernar Isla Mema junto a Astrid; para el otro, ser el líder de su especie. Pero, por el camino, deberán poner a prueba los lazos que los unen, plantando cara a la mayor amenaza que jamás haya afrontado... y a la aparición de una Furia Nocturna hembra.",
+    "generos": [
+      "animation",
+      "family",
+      "adventure"
+    ],
+    "director": "Dean DeBlois",
+    "reparto": [
+      "Jay Baruchel",
+      "America Ferrera",
+      "F. Murray Abraham",
+      "Cate Blanchett",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "Jonah Hill",
+      "Christopher Mintz-Plasse"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "kN3lE7rpggQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/166428",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/166428"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1170608",
     "tipo": "movie",
     "titulo": "Dune: Parte tres",
