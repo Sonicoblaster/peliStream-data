@@ -263,6 +263,43 @@
     "reproductor": "movimaster"
   },
   {
+    "id": "24428",
+    "tipo": "movie",
+    "titulo": "Los Vengadores",
+    "anio": "2012",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/a9mXeN9mSn5v4BFY7M01sQfeuDL.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una poderosa amenaza pone en peligro la seguridad del planeta, Nick Fury, director de SHIELD, decide reunir a los superhéroes más extraordinarios para formar un equipo capaz de salvar a la humanidad. El Capitán América, Iron Man, Thor, Hulk, Ojo de Halcón y la Viuda Negra deberán dejar a un lado sus diferencias y aprender a trabajar juntos para enfrentarse a un enemigo cuya fuerza supera todo lo conocido. Sin embargo, unir a personalidades tan distintas no será tarea fácil. Entre conflictos, desafíos y grandes batallas, los héroes descubrirán que solo unidos podrán evitar el caos y proteger el futuro de la Tierra.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Joss Whedon",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "Tom Hiddleston",
+      "Clark Gregg"
+    ],
+    "duracion": "2h 23m",
+    "trailer": "HQIiYqOVTWo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/24428",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/24428"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "675353",
     "tipo": "movie",
     "titulo": "Sonic 2: La película",
@@ -715,6 +752,117 @@
       }
     ],
     "reproductor": "vidfast"
+  },
+  {
+    "id": "299534",
+    "tipo": "movie",
+    "titulo": "Vengadores: Endgame",
+    "anio": "2019",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+    "posterError": "",
+    "sinopsis": "Tras la devastadora victoria de Thanos, el universo ha quedado sumido en el caos y los Vengadores deben afrontar las consecuencias de su derrota. Mientras Iron Man permanece perdido en el espacio, los héroes que aún quedan en la Tierra buscan la manera de revertir la catástrofe y recuperar todo lo que han perdido. Para lograrlo, deberán reunirse una vez más y contar con la ayuda de antiguos aliados, como Ojo de Halcón, Ant-Man y Capitana Marvel. Unidos por un último objetivo, los Vengadores se prepararán para librar la batalla definitiva contra Thanos, en una misión en la que estarán dispuestos a sacrificarlo todo para devolver la esperanza al universo.",
+    "generos": [
+      "adventure",
+      "science fiction",
+      "action"
+    ],
+    "director": "Anthony Russo",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "Josh Brolin",
+      "Don Cheadle"
+    ],
+    "duracion": "3h 1m",
+    "trailer": "UQ3bqYKnyhM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/299534",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/299534"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "299536",
+    "tipo": "movie",
+    "titulo": "Vengadores: Infinity War",
+    "anio": "2018",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+    "posterError": "",
+    "sinopsis": "Una nueva amenaza pone en peligro el universo con la llegada de Thanos, un poderoso tirano intergaláctico decidido a reunir las seis Gemas del Infinito para controlar toda la existencia. Ante semejante peligro, los Vengadores y sus aliados deberán unir sus fuerzas para impedir que consiga su objetivo. Sin embargo, esta vez se enfrentarán a un enemigo mucho más poderoso que cualquier otro al que hayan combatido. Mientras algunos héroes arriesgan sus vidas para proteger las gemas, Thanos avanza implacablemente con sus planes. Una batalla épica en la que el destino de la Tierra y del universo entero estará en juego.",
+    "generos": [
+      "adventure",
+      "action",
+      "science fiction"
+    ],
+    "director": "Anthony Russo",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Josh Brolin",
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Don Cheadle",
+      "Benedict Cumberbatch"
+    ],
+    "duracion": "2h 29m",
+    "trailer": "-f5PwE_Q8Fs",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/299536",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/299536"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "99861",
+    "tipo": "movie",
+    "titulo": "Vengadores: La era de Ultrón",
+    "anio": "2015",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/71wSx6MQm8EbMNDi3vVaD8nD9SL.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Tony Stark intenta reactivar un programa destinado a proteger la paz mundial, un inesperado fallo da vida a Ultrón, una inteligencia artificial que considera a la humanidad una amenaza para el planeta. Ante el peligro de una destrucción global, Iron Man, Capitán América, Thor, Hulk, la Viuda Negra y Ojo de Halcón deberán unir sus fuerzas para detener sus planes. Sin embargo, las diferencias entre los héroes y la aparición de inesperadas alianzas pondrán a prueba la unión del equipo. Los Vengadores tendrán que enfrentarse a uno de sus mayores desafíos en una batalla decisiva por el futuro de la humanidad.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joss Whedon",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Chris Evans",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "James Spader",
+      "Samuel L. Jackson"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "K7Wx1xZjx98",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/99861",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/99861"
+      }
+    ],
+    "reproductor": "playlatin"
   },
   {
     "id": "61811",
@@ -14331,6 +14479,175 @@
       }
     ],
     "url": "https://playlatinsrc.co/serial/1408/1/1",
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "84958",
+    "tipo": "tv",
+    "titulo": "Loki",
+    "anio": "2021",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+    "posterError": "",
+    "sinopsis": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos ocurridos en \"Avengers: Endgame (2019)\" y se le da a elegir enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
+    "generos": [
+      "drama",
+      "sci fi fantasy"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "uz1CREWyISo",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/84958/1/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/84958/1/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/84958/1/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/84958/1/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/84958/1/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/84958/1/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/84958/2/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/84958/2/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/84958/2/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/84958/2/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/84958/2/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 2,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/84958/2/6",
+        "servidor": "playlatin"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/1",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/2",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/3",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/4",
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/5",
+        "temporada": 1,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/1/6",
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/1",
+        "temporada": 2,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/2",
+        "temporada": 2,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/3",
+        "temporada": 2,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/4",
+        "temporada": 2,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/5",
+        "temporada": 2,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/84958/2/6",
+        "temporada": 2,
+        "episodio": 6
+      }
+    ],
+    "url": "https://playlatinsrc.co/serial/84958/1/1",
     "reproductor": "playlatin"
   },
   {
