@@ -190,6 +190,117 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "822119",
+    "tipo": "movie",
+    "titulo": "Capitán América: Brave New World",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/j7QbUVvN9qY4ygqDKgWA9dnuEo0.jpg",
+    "posterError": "",
+    "sinopsis": "Tras reunirse con el recién elegido presidente de los EE. UU., Thaddeus Ross, Sam se encuentra en medio de un incidente internacional. Debe descubrir el motivo que se esconde tras un perverso complot global, antes de que su verdadero artífice enfurezca al mundo entero.",
+    "generos": [
+      "action",
+      "thriller",
+      "science fiction"
+    ],
+    "director": "Julius Onah",
+    "reparto": [
+      "Anthony Mackie",
+      "Harrison Ford",
+      "Danny Ramirez",
+      "Shira Haas",
+      "Tim Blake Nelson",
+      "Carl Lumbly",
+      "Giancarlo Esposito",
+      "Liv Tyler"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "S1rK531kI_8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/822119",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/822119"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "271110",
+    "tipo": "movie",
+    "titulo": "Capitán América: Civil War",
+    "anio": "2016",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/g6UTwUVFYWI8VPWo5GylnbZVhin.jpg",
+    "posterError": "",
+    "sinopsis": "Steve Rogers lidera un nuevo equipo de Vengadores en su esfuerzo por proteger a la humanidad. Tras otro incidente internacional relacionado con los Vengadores que ocasiona daños colaterales, la presión política fuerza a crear un sistema de registro y un cuerpo gubernamental para determinar cuándo se requiere los servicios del equipo. El nuevo status quo divide a los Vengadores mientras intentan salvar al mundo de un nuevo y perverso villano.",
+    "generos": [
+      "adventure",
+      "action",
+      "science fiction"
+    ],
+    "director": "Joe Russo",
+    "reparto": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Scarlett Johansson",
+      "Sebastian Stan",
+      "Anthony Mackie",
+      "Don Cheadle",
+      "Jeremy Renner",
+      "Chadwick Boseman"
+    ],
+    "duracion": "2h 27m",
+    "trailer": "LuOLcuKVFwY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/271110",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/271110"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1771",
+    "tipo": "movie",
+    "titulo": "Capitán América: El primer vengador",
+    "anio": "2011",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg",
+    "posterError": "",
+    "sinopsis": "Nacido durante la Gran Depresión, Steve Rogers creció como un chico enclenque en una familia pobre. Horrorizado por las noticias que llegaban de Europa sobre los nazis, decidió enrolarse en el ejército; sin embargo, debido a su precaria salud, fue rechazado una y otra vez. Enternecido por sus súplicas, el general Chester Phillips le ofrece la oportunidad de tomar parte en un experimento especial: la Operación Renacimiento. Tras meses de preparación y entrenamiento recibe su primera misión como Capitán América. Armado con un escudo indestructible y su inteligencia para la batalla, el Capitán América emprende la guerra contra el mal, como centinela de la libertad y como líder de los Vengadores.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joe Johnston",
+    "reparto": [
+      "Chris Evans",
+      "Hayley Atwell",
+      "Sebastian Stan",
+      "Tommy Lee Jones",
+      "Hugo Weaving",
+      "Dominic Cooper",
+      "Richard Armitage",
+      "Stanley Tucci"
+    ],
+    "duracion": "2h 4m",
+    "trailer": "YqEJ0jpFvSU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1771",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1771"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "10191",
     "tipo": "movie",
     "titulo": "Cómo entrenar a tu dragón",
@@ -382,6 +493,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "284052",
+    "tipo": "movie",
+    "titulo": "Doctor Strange",
+    "anio": "2016",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/wJEZI3PWyMW7qcW6n9jyCh7Cclf.jpg",
+    "posterError": "",
+    "sinopsis": "La vida del famoso neurocirujano Stephen Strange cambia radicalmente cuando un accidente le impide el uso de sus manos y se ve forzado a buscar una cura en un misterioso enclave. Inmediatamente aprende que no solo es un sanatorio... es también el frente de batalla contra oscuras fuerzas, y debe elegir entre volver a su antigua vida o defender al mundo como el más poderoso hechicero del momento. Algunas secuencias o formas con luces parpadeantes pueden afectar a los espectadores fotosensibles.",
+    "generos": [
+      "fantasy",
+      "adventure",
+      "action"
+    ],
+    "director": "Scott Derrickson",
+    "reparto": [
+      "Benedict Cumberbatch",
+      "Chiwetel Ejiofor",
+      "Rachel McAdams",
+      "Benedict Wong",
+      "Mads Mikkelsen",
+      "Tilda Swinton",
+      "Michael Stuhlbarg",
+      "Benjamin Bratt"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "PqTILYUNU3s",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/284052",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/284052"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "453395",
+    "tipo": "movie",
+    "titulo": "Doctor Strange en el multiverso de la locura",
+    "anio": "2022",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1w3MlLZPqr2Pm5loQ9h2gJwenMr.jpg",
+    "posterError": "",
+    "sinopsis": "Viaja a lo desconocido con el Doctor Strange, quien, con la ayuda de tanto antiguos como nuevos aliados místicos, recorre las complejas y peligrosas realidades alternativas del multiverso para enfrentarse a un nuevo y misterioso adversario.",
+    "generos": [
+      "fantasy",
+      "action",
+      "adventure"
+    ],
+    "director": "Sam Raimi",
+    "reparto": [
+      "Benedict Cumberbatch",
+      "Xochitl Gomez",
+      "Elizabeth Olsen",
+      "Chiwetel Ejiofor",
+      "Benedict Wong",
+      "Rachel McAdams",
+      "Jett Klyne",
+      "Julian Hilliard"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "LZbQJVO1Dk8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/453395",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/453395"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1170608",
     "tipo": "movie",
     "titulo": "Dune: Parte tres",
@@ -563,6 +748,119 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1137888"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1726",
+    "tipo": "movie",
+    "titulo": "Iron Man",
+    "anio": "2008",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
+    "posterError": "",
+    "sinopsis": "El multimillonario fabricante de armas Tony Stark debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en 'El hombre de hierro' para combatir el mal a escala global.",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Jon Favreau",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Terrence Howard",
+      "Jeff Bridges",
+      "Gwyneth Paltrow",
+      "Leslie Bibb",
+      "Shaun Toub",
+      "Faran Tahir",
+      "Clark Gregg",
+      "Bill Smitrovich"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "Rxxfxhuob04",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1726",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1726"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "10138",
+    "tipo": "movie",
+    "titulo": "Iron Man 2",
+    "anio": "2010",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg",
+    "posterError": "",
+    "sinopsis": "El mundo sabe que el multimillonario Tony Stark es Iron Man, el superhéroe enmascarado. Sometido a presiones por parte del gobierno, la prensa y la opinión pública para que comparta su tecnología con el ejército, Tony es reacio a desvelar los secretos de la armadura de Iron Man porque teme que esa información pueda caer en manos indeseables.",
+    "generos": [
+      "adventure",
+      "action",
+      "science fiction"
+    ],
+    "director": "Jon Favreau",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow",
+      "Don Cheadle",
+      "Scarlett Johansson",
+      "Sam Rockwell",
+      "Mickey Rourke",
+      "Samuel L. Jackson",
+      "Clark Gregg"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "2ntqYcKLJME",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/10138",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/10138"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "68721",
+    "tipo": "movie",
+    "titulo": "Iron Man 3",
+    "anio": "2013",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ky38H2S7bWVl46OtAH5kJv6pYAw.jpg",
+    "posterError": "",
+    "sinopsis": "El descarado y brillante empresario Tony Stark/Iron Man se enfrentará a un enemigo cuyo poder no conoce límites. Cuando Stark comprende que su enemigo ha destruido su universo personal, se embarca en una angustiosa búsqueda para encontrar a los responsables. Este viaje pondrá a prueba su entereza una y otra vez. Acorralado, Stark tendrá que sobrevivir por sus propios medios, confiando en su ingenio y su instinto para proteger a las personas que quiere.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Shane Black",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow",
+      "Don Cheadle",
+      "Guy Pearce",
+      "Rebecca Hall",
+      "Jon Favreau",
+      "Ben Kingsley",
+      "James Badge Dale",
+      "Stephanie Szostak"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "dc1ynDpSVdE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/68721",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/68721"
       }
     ],
     "reproductor": "playlatin"
@@ -1252,6 +1550,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "566525",
+    "tipo": "movie",
+    "titulo": "Shang-Chi y la leyenda de los Diez Anillos",
+    "anio": "2021",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lE8Pet7FMzOFUBMToH7l7g1XAny.jpg",
+    "posterError": "",
+    "sinopsis": "Adaptación cinematográfica del héroe creado por Steve Englehart y Jim Starlin en 1973, un personaje mitad chino, mitad americano, cuyo característico estilo de combate mezclaba kung-fu, nunchacos y armas de fuego.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Destin Daniel Cretton",
+    "reparto": [
+      "Simu Liu",
+      "Tony Leung Chiu-Wai",
+      "Awkwafina",
+      "Ben Kingsley",
+      "Meng'er Zhang",
+      "Fala Chen",
+      "Michelle Yeoh",
+      "Yuen Wah",
+      "Florian Munteanu"
+    ],
+    "duracion": "2h 12m",
+    "trailer": "MQRF_YezCgA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/566525",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/566525"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "675353",
     "tipo": "movie",
     "titulo": "Sonic 2: La película",
@@ -1480,6 +1816,159 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1226863"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "10195",
+    "tipo": "movie",
+    "titulo": "Thor",
+    "anio": "2011",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qFAVW4XJaxhj7PcpiUI5hhO9bOX.jpg",
+    "posterError": "",
+    "sinopsis": "Thor es un arrogante y codicioso guerrero cuya imprudencia desata una antigua guerra. Por ese motivo, su padre Odín lo castiga desterrándolo a la Tierra para que viva entre los hombres y descubra así el verdadero sentido de la humildad. Cuando el villano más peligroso de su mundo envía a la Tierra a las fuerzas más oscuras de Asgard, Thor se dará cuenta de lo que realmente hace falta para ser un verdadero héroe.",
+    "generos": [
+      "adventure",
+      "fantasy",
+      "action"
+    ],
+    "director": "Kenneth Branagh",
+    "reparto": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Tom Hiddleston",
+      "Anthony Hopkins",
+      "Stellan Skarsgård",
+      "Kat Dennings",
+      "Clark Gregg",
+      "Colm Feore",
+      "Idris Elba"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "gNOX4SEQ7aM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/10195",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/10195"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "76338",
+    "tipo": "movie",
+    "titulo": "Thor: el mundo oscuro",
+    "anio": "2013",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gPAmH41VpK5UPaNhAiNJePzrL8z.jpg",
+    "posterError": "",
+    "sinopsis": "Thor lucha por restablecer el orden en el cosmos, pero una antigua raza liderada por el vengativo Malekith regresa con el propósito de volver a sumir el universo en la oscuridad. Se trata de un villano con el que ni siquiera Odín y Asgard se atreven a enfrentarse; por esa razón, Thor tendrá que emprender un viaje muy peligroso, durante el cual se reunirá con Jane Foster y la obligará a sacrificarlo todo para salvar el mundo.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Alan Taylor",
+    "reparto": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Tom Hiddleston",
+      "Christopher Eccleston",
+      "Anthony Hopkins",
+      "Jaimie Alexander",
+      "Zachary Levi",
+      "Ray Stevenson",
+      "Tadanobu Asano"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "Ymawf94_LFM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/76338",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/76338"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "616037",
+    "tipo": "movie",
+    "titulo": "Thor: Love and Thunder",
+    "anio": "2022",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/z9ajF6E39Hg2pXUofmUYgZHvdX.jpg",
+    "posterError": "",
+    "sinopsis": "El Dios del Trueno emprende un viaje que no se parece en nada a lo que se ha enfrentado hasta ahora: una búsqueda de la paz interior. Pero el retiro de Thor se ve interrumpido por un asesino galáctico conocido como Gorr el Carnicero de Dioses. Para hacer frente a la amenaza, Thor solicita la ayuda de Valkiria, de Korg y de su ex novia Jane Foster que, para sorpresa de Thor, empuña su martillo mágico, Mjolnir, como la Poderosa Thor. Juntos, se embarcan en una aventura cósmica en la que tendrán que descubrir el misterio de la venganza del Carnicero de Dioses y detenerlo antes de que sea demasiado tarde.",
+    "generos": [
+      "fantasy",
+      "action",
+      "comedy"
+    ],
+    "director": "Taika Waititi",
+    "reparto": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Christian Bale",
+      "Tessa Thompson",
+      "Taika Waititi",
+      "Russell Crowe",
+      "Jaimie Alexander",
+      "Idris Elba",
+      "Chris Pratt"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "9jrffoywRUU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/616037",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/616037"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "284053",
+    "tipo": "movie",
+    "titulo": "Thor: Ragnarok",
+    "anio": "2017",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pGtkLdk4rnF2A3Yz2BHiTgRwMU4.jpg",
+    "posterError": "",
+    "sinopsis": "Thor está preso al otro lado del universo sin su poderoso martillo y se enfrenta a una carrera contra el tiempo. Su objetivo es volver a Asgard y parar el Ragnarok porque significaría la destrucción de su planeta natal y el fin de la civilización Asgardiana a manos de una todopoderosa y nueva amenaza, la implacable Hela. Pero, primero deberá sobrevivir a una competición letal de gladiadores que lo enfrentará a su aliado y compañero en los Vengadores, ¡el Increíble Hulk!",
+    "generos": [
+      "action",
+      "adventure",
+      "comedy",
+      "science fiction"
+    ],
+    "director": "Taika Waititi",
+    "reparto": [
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Tom Hiddleston",
+      "Cate Blanchett",
+      "Idris Elba",
+      "Jeff Goldblum",
+      "Tessa Thompson",
+      "Karl Urban",
+      "Anthony Hopkins"
+    ],
+    "duracion": "2h 11m",
+    "trailer": "Cdp7Xo0x0Uw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/284053",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/284053"
       }
     ],
     "reproductor": "playlatin"
@@ -2050,6 +2539,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "36657",
+    "tipo": "movie",
+    "titulo": "X-Men",
+    "anio": "2000",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aF170xLGytZcC0xeSlSamImgIi4.jpg",
+    "posterError": "",
+    "sinopsis": "En un futuro cercano, la humanidad comienza a ver aparecer una nueva raza; los mutantes. Dotados de extraños y variados poderes, están agrupados en dos bandos: los que abogan por la integración y el entendimiento con la humanidad, encabezados por el doctor Charles Xavier, y los que buscan el enfrentamiento con una raza que consideran inferior y que les odia, dirigidos por Magnus, alias Magneto, un peligroso mutante con extraordinarios poderes.",
+    "generos": [
+      "adventure",
+      "action",
+      "science fiction"
+    ],
+    "director": "Bryan Singer",
+    "reparto": [
+      "Hugh Jackman",
+      "Patrick Stewart",
+      "Ian McKellen",
+      "Famke Janssen",
+      "James Marsden",
+      "Halle Berry",
+      "Anna Paquin",
+      "Tyler Mane",
+      "Ray Park"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "s4Wqw8tqgdM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/36657",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/36657"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "249522",
     "tipo": "tv",
     "titulo": "Beast Games",
@@ -2431,6 +2958,140 @@
       }
     ],
     "url": "https://playlatinsrc.co/serial/249522/1/1",
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "85271",
+    "tipo": "tv",
+    "titulo": "Bruja Escarlata y Visión",
+    "anio": "2021",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/j2VeSZ7tncd2p8z1CeMnxbxK76b.jpg",
+    "posterError": "",
+    "sinopsis": "Combinando el estilo clásico de las sitcoms con el MCU (Universo Cinematográfico de Marvel), cuenta la historia Wanda Maximoff y Vision, dos seres con superpoderes que viven una vida idílica en las afueras de una ciudad hasta que un día comienzan a sospechar que no todo es lo que parece.",
+    "generos": [
+      "sci fi fantasy",
+      "mystery",
+      "drama"
+    ],
+    "director": "Josh Stamberg",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "tCE4CpxlaqE",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/85271/1/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/85271/1/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/85271/1/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/85271/1/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/85271/1/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/85271/1/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/85271/1/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/85271/1/8",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 9,
+        "url": "https://playlatinsrc.co/serial/85271/1/9",
+        "servidor": "playlatin"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/1",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/2",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/3",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/4",
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/5",
+        "temporada": 1,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/6",
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/7",
+        "temporada": 1,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/8",
+        "temporada": 1,
+        "episodio": 8
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/85271/1/9",
+        "temporada": 1,
+        "episodio": 9
+      }
+    ],
+    "url": "https://playlatinsrc.co/serial/85271/1/1",
     "reproductor": "playlatin"
   },
   {
@@ -14010,6 +14671,104 @@
       }
     ],
     "url": "https://playlatinsrc.co/serial/5920/1/1",
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "88396",
+    "tipo": "tv",
+    "titulo": "Falcon y el Soldado de Invierno",
+    "anio": "2021",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kW3vNNeeIDkZ2xoRyWmNkeOK6f1.jpg",
+    "posterError": "",
+    "sinopsis": "Siguiendo los eventos de 'Vengadores: Endgame', Sam Wilson/Falcon y Bucky Barnes/Soldado de Invierno se unen en una aventura global que pondrá a prueba sus habilidades... y su paciencia",
+    "generos": [
+      "action adventure",
+      "sci fi fantasy",
+      "drama"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "BHZzb1YtnBo",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/88396/1/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/88396/1/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/88396/1/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/88396/1/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/88396/1/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/88396/1/6",
+        "servidor": "playlatin"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/1",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/2",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/3",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/4",
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/5",
+        "temporada": 1,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/88396/1/6",
+        "temporada": 1,
+        "episodio": 6
+      }
+    ],
+    "url": "https://playlatinsrc.co/serial/88396/1/1",
     "reproductor": "playlatin"
   },
   {
