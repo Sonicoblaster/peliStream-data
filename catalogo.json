@@ -753,6 +753,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "298618",
+    "tipo": "movie",
+    "titulo": "Flash",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gNbZNuZ2fBferjJspfmvnskODGc.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su intento de salvar a su familia altera sin darse cuenta el futuro, Barry Allen queda atrapado en una realidad en la que el General Zod ha regresado y no hay superhéroes a quienes recurrir. Para salvar el mundo en el que se encuentra y regresar al futuro que conoce, la única esperanza de Barry es correr por su vida. Pero, ¿será suficiente hacer el sacrificio máximo para restablecer el universo?",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Andy Muschietti",
+    "reparto": [
+      "Ezra Miller",
+      "Sasha Calle",
+      "Michael Keaton",
+      "Michael Shannon",
+      "Ron Livingston",
+      "Maribel Verdú",
+      "Kiersey Clemons",
+      "Antje Traue"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "gun18R-zXVU",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/298618?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/298618?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
     "id": "1726",
     "tipo": "movie",
     "titulo": "Iron Man",
@@ -1893,6 +1930,159 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1226863",
+    "tipo": "movie",
+    "titulo": "Super Mario Galaxy la película",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/cyrJXK2w5JMV1fpoOnkH17sjUBk.jpg",
+    "posterError": "",
+    "sinopsis": "Tras encontrar su lugar en el Reino Champiñón, Mario y Luigi disfrutan de una tranquila vida junto a la princesa Peach y sus amigos. Sin embargo, una misteriosa llamada de auxilio relacionada con el pasado secreto de Peach los llevará a embarcarse en una nueva aventura mucho más peligrosa de lo esperado. Junto a sus inseparables aliados, los hermanos deberán recorrer mundos desconocidos y galaxias lejanas, donde conocerán nuevos personajes y se enfrentarán a amenazas que ponen en peligro el equilibrio de varios universos. Una emocionante aventura llena de acción, humor y sorpresas en la que la valentía, la amistad y el trabajo en equipo serán fundamentales para salvarlo todo.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy",
+      "animation"
+    ],
+    "director": "Michael Jelenic",
+    "reparto": [
+      "Chris Pratt",
+      "Charlie Day",
+      "Anya Taylor-Joy",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Benny Safdie",
+      "Donald Glover",
+      "Glen Powell",
+      "Brie Larson"
+    ],
+    "duracion": "1h 38m",
+    "trailer": "Hz57G2KaAp8",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/1226863?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/1226863?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "1081003",
+    "tipo": "movie",
+    "titulo": "Supergirl",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/Ao9ucdnMaBhNt528Z5S4Wxovgnf.jpg",
+    "posterError": "",
+    "sinopsis": "Kara Zor-El es una heroína errabunda que decide aliarse a regañadientes con un compañero improbable para comenzar un viaje épico e interestelar de venganza y justicia, en el cual deberá decidir si su fuerza sirve para destruir o para proteger.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Craig Gillespie",
+    "reparto": [
+      "Milly Alcock",
+      "Eve Ridley",
+      "Matthias Schoenaerts",
+      "Jason Momoa",
+      "David Krumholtz",
+      "Emily Beecham",
+      "David Corenswet",
+      "Kadiff Kirwan",
+      "Thalissa Teixeira"
+    ],
+    "duracion": "1h 48m",
+    "trailer": "rjT2Naumaoo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1081003",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1081003"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1061474",
+    "tipo": "movie",
+    "titulo": "Superman",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fvUJb08yatV2b3NUSwuYdQKYoFd.jpg",
+    "posterError": "",
+    "sinopsis": "En un mundo que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con los valores humanos que moldearon su carácter. Criado en la Tierra, representa la verdad, la justicia y el estilo americano, pero debe enfrentarse a un mundo cínico que cuestiona sus ideales. Entre el deber de proteger a la humanidad y la búsqueda de su identidad, Superman demuestra que la esperanza y la bondad nunca pasan de moda, incluso en los tiempos más oscuros, inspirando a otros a creer en un futuro mejor.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "James Gunn",
+    "reparto": [
+      "David Corenswet",
+      "Rachel Brosnahan",
+      "Nicholas Hoult",
+      "Edi Gathegi",
+      "Nathan Fillion",
+      "Isabela Merced",
+      "María Gabriela de Faría",
+      "Skyler Gisondo"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "JCl5ohdEtv8",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/1061474?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/1061474?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "414906",
+    "tipo": "movie",
+    "titulo": "The Batman",
+    "anio": "2022",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kOD0qxiUmSg7M5LeHNWT6KffsNQ.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes del autor, Batman debe forjar nuevas relaciones, desenmascarar al culpable y hacer justicia al abuso de poder y la corrupción que durante mucho tiempo han asolado Gotham City.",
+    "generos": [
+      "crime",
+      "mystery",
+      "thriller"
+    ],
+    "director": "Matt Reeves",
+    "reparto": [
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Jeffrey Wright",
+      "Colin Farrell",
+      "Paul Dano",
+      "John Turturro",
+      "Andy Serkis",
+      "Peter Sarsgaard",
+      "Barry Keoghan"
+    ],
+    "duracion": "2h 57m",
+    "trailer": "IqRRLA6pZvo",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/414906?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/414906?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
     "id": "10195",
     "tipo": "movie",
     "titulo": "Thor",
@@ -2647,6 +2837,82 @@
       }
     ],
     "reproductor": "playlatin"
+  },
+  {
+    "id": "297762",
+    "tipo": "movie",
+    "titulo": "Wonder Woman",
+    "anio": "2017",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yjzHtHSAPDdRQejnTyFbifX2gef.jpg",
+    "posterError": "",
+    "sinopsis": "Diana, princesa de las Amazonas, entrenada para ser una guerrera invencible, fue criada en una isla paradisíaca protegida, hasta que un día, un piloto norteamericano, que tuvo un accidente y acabó en sus costas, le habló de un gran conflicto existente en el mundo, la Primera Guerra Mundial. Diana decidió salir de la isla, convencida de que podía detener la terrible amenaza. Ahora lucha como Wonder Woman, junto a los hombres, en la guerra que acabará con todas las guerras y descubre todos sus poderes y su verdadero destino.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Patty Jenkins",
+    "reparto": [
+      "Gal Gadot",
+      "Chris Pine",
+      "Connie Nielsen",
+      "Robin Wright",
+      "Danny Huston",
+      "David Thewlis",
+      "Saïd Taghmaoui",
+      "Ewen Bremner",
+      "Eugene Brave Rock"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "vHMOq8r8H8E",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/297762?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/297762?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
+  },
+  {
+    "id": "464052",
+    "tipo": "movie",
+    "titulo": "Wonder Woman 1984",
+    "anio": "2020",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jIIjsExCEv6lsfQGHTXDPk3Q0M5.jpg",
+    "posterError": "",
+    "sinopsis": "En 1984, en plena guerra fría, Diana Prince, conocida como Wonder Woman se enfrenta al empresario Maxwell Lord y a su antigua amiga Barbara Minerva / Cheetah, una villana que posee fuerza y agilidad sobrehumanas.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Patty Jenkins",
+    "reparto": [
+      "Gal Gadot",
+      "Chris Pine",
+      "Kristen Wiig",
+      "Pedro Pascal",
+      "Robin Wright",
+      "Connie Nielsen",
+      "Lilly Aspell",
+      "Amr Waked",
+      "Kristoffer Polaha"
+    ],
+    "duracion": "2h 31m",
+    "trailer": "uaPbtACMxdQ",
+    "temporadas": [],
+    "url": "https://api.moviemaster.lat/e/movie/464052?color=0ea5e9&lang=LAT",
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/movie/464052?color=0ea5e9&lang=LAT"
+      }
+    ],
+    "reproductor": "movimaster"
   },
   {
     "id": "36657",
