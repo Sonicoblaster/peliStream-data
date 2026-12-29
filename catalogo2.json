@@ -2237,6 +2237,127 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "224377",
+    "tipo": "tv",
+    "titulo": "Harry Potter",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
+    "posterError": "",
+    "sinopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+    "generos": [
+      "sci fi fantasy",
+      "action adventure"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "1_INwOr_gS8",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://playlatinsrc.co/serial/224377/1/1",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://playlatinsrc.co/serial/224377/1/2",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://playlatinsrc.co/serial/224377/1/3",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 4,
+        "url": "https://playlatinsrc.co/serial/224377/1/4",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 5,
+        "url": "https://playlatinsrc.co/serial/224377/1/5",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 6,
+        "url": "https://playlatinsrc.co/serial/224377/1/6",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 7,
+        "url": "https://playlatinsrc.co/serial/224377/1/7",
+        "servidor": "playlatin"
+      },
+      {
+        "temporada": 1,
+        "episodio": 8,
+        "url": "https://playlatinsrc.co/serial/224377/1/8",
+        "servidor": "playlatin"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/1",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/2",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/3",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/4",
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/5",
+        "temporada": 1,
+        "episodio": 5
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/6",
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/7",
+        "temporada": 1,
+        "episodio": 7
+      },
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/serial/224377/1/8",
+        "temporada": 1,
+        "episodio": 8
+      }
+    ],
+    "url": "https://playlatinsrc.co/serial/224377/1/1",
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1408",
     "tipo": "tv",
     "titulo": "House",
