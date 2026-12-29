@@ -904,6 +904,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "911430",
+    "tipo": "movie",
+    "titulo": "F1 la película",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+    "posterError": "",
+    "sinopsis": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+    "generos": [
+      "action",
+      "drama"
+    ],
+    "director": "Joseph Kosinski",
+    "reparto": [
+      "Brad Pitt",
+      "Damson Idris",
+      "Javier Bardem",
+      "Kerry Condon",
+      "Tobias Menzies",
+      "Kim Bodnia",
+      "Sarah Niles",
+      "Will Merrick",
+      "Joseph Balderrama"
+    ],
+    "duracion": "2h 35m",
+    "trailer": "BuZFpr_l9G4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/911430",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/911430"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "298618",
     "tipo": "movie",
     "titulo": "Flash",
@@ -2043,6 +2080,117 @@
     "reproductor": "movimaster"
   },
   {
+    "id": "557",
+    "tipo": "movie",
+    "titulo": "Spider-Man",
+    "anio": "2002",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bCDaKZLRkrVVtPNyHxUfKvepW1N.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker es un joven y tímido estudiante que vive con su tía May y su tío Ben desde la muerte de sus padres. Un día es mordido por una araña que ha sido modificada genéticamente, descubriendo al día siguiente que posee unos poderes poco habituales: tiene la fuerza y agilidad de una araña.",
+    "generos": [
+      "action",
+      "science fiction"
+    ],
+    "director": "Sam Raimi",
+    "reparto": [
+      "Tobey Maguire",
+      "Willem Dafoe",
+      "Kirsten Dunst",
+      "James Franco",
+      "Cliff Robertson",
+      "Rosemary Harris",
+      "J.K. Simmons",
+      "Joe Manganiello"
+    ],
+    "duracion": "2h 1m",
+    "trailer": "zWT32yFM8bU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/557",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/557"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "558",
+    "tipo": "movie",
+    "titulo": "Spider-Man 2",
+    "anio": "2004",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tGYrkVuskQKyRZ9WRS6wPTPBJpm.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker intenta compaginar su vida personal con sus responsabilidades como Spider-Man, pero cada vez le resulta más complicado. Sus problemas económicos, los conflictos con su mejor amigo Harry y el amor imposible que siente por Mary Jane lo llevan a cuestionarse si puede seguir siendo un superhéroe. Mientras tanto, el brillante científico Otto Octavius sufre un accidente durante un experimento que provoca que sus brazos mecánicos cobren vida propia y terminen controlando su mente, convirtiéndolo en el peligroso Doctor Octopus. Cuando sus acciones amenazan a las personas que más quiere, Peter deberá recuperar la confianza en sí mismo y asumir una vez más la responsabilidad de proteger a los inocentes.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Sam Raimi",
+    "reparto": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Alfred Molina",
+      "Rosemary Harris",
+      "J.K. Simmons",
+      "Donna Murphy",
+      "Daniel Gillies",
+      "Dylan Baker"
+    ],
+    "duracion": "2h 15m",
+    "trailer": "0EhKGAfNBBw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/558",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/558"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "559",
+    "tipo": "movie",
+    "titulo": "Spider-Man 3",
+    "anio": "2007",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/589rUff9Ai272uMudb9Dn7k88Oa.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker parece haber encontrado el equilibrio entre su vida personal y sus responsabilidades como Spider-Man, disfrutando por fin de su relación con Mary Jane. Sin embargo, todo cambia cuando un misterioso simbionte se adhiere a su traje, otorgándole nuevos poderes y despertando su lado más oscuro, lleno de ira y arrogancia. Mientras lucha por controlar su nueva personalidad y proteger a quienes quiere, deberá enfrentarse a dos peligrosos enemigos: el Hombre de Arena y Venom, unidos por su deseo de venganza. Peter tendrá que superar sus propios demonios y decidir entre dejarse llevar por el poder o recuperar los valores que siempre lo han convertido en un héroe.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Sam Raimi",
+    "reparto": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Thomas Haden Church",
+      "Topher Grace",
+      "Bryce Dallas Howard",
+      "Rosemary Harris",
+      "J.K. Simmons"
+    ],
+    "duracion": "2h 19m",
+    "trailer": "vcmPnDUdPGk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/559",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/559"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "969681",
     "tipo": "movie",
     "titulo": "Spider-Man: Brand New Day",
@@ -2075,6 +2223,196 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/969681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "569094",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Cruzando el Multiverso",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
+    "posterError": "",
+    "sinopsis": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joaquim Dos Santos",
+    "reparto": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Brian Tyree Henry",
+      "Luna Lauren Vélez",
+      "Jake Johnson",
+      "Jason Schwartzman",
+      "Issa Rae"
+    ],
+    "duracion": "2h 20m",
+    "trailer": "0BJ9J5ZFMSI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/569094",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/569094"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "315635",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Homecoming",
+    "anio": "2017",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Jon Watts",
+    "reparto": [
+      "Tom Holland",
+      "Michael Keaton",
+      "Robert Downey Jr.",
+      "Marisa Tomei",
+      "Jon Favreau",
+      "Gwyneth Paltrow",
+      "Zendaya",
+      "Donald Glover",
+      "Jacob Batalon"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "4szh13HYDRc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/315635",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/315635"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "429617",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Lejos de Casa",
+    "anio": "2019",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Jon Watts",
+    "reparto": [
+      "Tom Holland",
+      "Jake Gyllenhaal",
+      "Samuel L. Jackson",
+      "Marisa Tomei",
+      "Jon Favreau",
+      "Zendaya",
+      "Jacob Batalon",
+      "Tony Revolori",
+      "Angourie Rice"
+    ],
+    "duracion": "2h 9m",
+    "trailer": "Sz-CfAthSVk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/429617",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/429617"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "634649",
+    "tipo": "movie",
+    "titulo": "Spider-Man: No Way Home",
+    "anio": "2021",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Jon Watts",
+    "reparto": [
+      "Tom Holland",
+      "Andrew Garfield",
+      "Tobey Maguire",
+      "Zendaya",
+      "Benedict Cumberbatch",
+      "Jacob Batalon",
+      "Jon Favreau",
+      "Jamie Foxx",
+      "Willem Dafoe"
+    ],
+    "duracion": "2h 28m",
+    "trailer": "Df00ZNYEcAY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/634649",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/634649"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "324857",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Un nuevo universo",
+    "anio": "2018",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+    "posterError": "",
+    "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Rodney Rothman",
+    "reparto": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Brian Tyree Henry",
+      "Lily Tomlin",
+      "Luna Lauren Vélez",
+      "Zoë Kravitz"
+    ],
+    "duracion": "1h 56m",
+    "trailer": "eRNpNxy84Ik",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/324857",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/324857"
       }
     ],
     "reproductor": "playlatin"
@@ -2232,6 +2570,82 @@
       }
     ],
     "reproductor": "movimaster"
+  },
+  {
+    "id": "1930",
+    "tipo": "movie",
+    "titulo": "The Amazing Spider-Man",
+    "anio": "2012",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4cw1Vpp68ec518BHiS6gfa3yDoU.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker es un adolescente que vive con sus tíos desde la desaparición de sus padres. Tímido y reservado, intenta encontrar respuestas sobre su pasado mientras afronta los problemas propios de su edad y sus sentimientos por Gwen Stacy. Todo cambia cuando, durante una visita a un laboratorio, es picado por una araña modificada genéticamente que le otorga increíbles habilidades. Poco a poco, Peter descubre sus nuevos poderes y decide utilizarlos para convertirse en Spider-Man. Mientras investiga el misterio que rodea a sus padres, se cruzará con el doctor Curt Connors, un científico cuya ambición lo llevará a transformarse en una peligrosa criatura conocida como El Lagarto. Peter deberá aprender que tener grandes poderes implica una enorme responsabilidad.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Marc Webb",
+    "reparto": [
+      "Andrew Garfield",
+      "Emma Stone",
+      "Rhys Ifans",
+      "Denis Leary",
+      "Martin Sheen",
+      "Sally Field",
+      "Irrfan Khan",
+      "Campbell Scott",
+      "Embeth Davidtz"
+    ],
+    "duracion": "2h 16m",
+    "trailer": "XmR5HlEPYiw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1930",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1930"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "102382",
+    "tipo": "movie",
+    "titulo": "The Amazing Spider-Man 2: El Poder de Electro",
+    "anio": "2014",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/A0K1rY3FCQGO5rSH0Ken9GareSA.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker intenta encontrar el equilibrio entre su vida como Spider-Man y su relación con Gwen Stacy, mientras sigue luchando por cumplir la promesa de mantenerla alejada de los peligros que le rodean. Sin embargo, la aparición de Electro, un poderoso villano capaz de controlar la electricidad, pondrá en peligro la ciudad y a todos sus habitantes. Además, el regreso de su viejo amigo Harry Osborn traerá nuevas revelaciones sobre el pasado de Peter y los secretos de su familia. Entre nuevos enemigos, difíciles decisiones y sentimientos enfrentados, Spider-Man deberá demostrar una vez más su valentía para proteger a quienes más quiere.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Marc Webb",
+    "reparto": [
+      "Andrew Garfield",
+      "Emma Stone",
+      "Jamie Foxx",
+      "Dane DeHaan",
+      "Colm Feore",
+      "Felicity Jones",
+      "Paul Giamatti",
+      "Sally Field",
+      "Embeth Davidtz"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "BQq8z6o3aJk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/102382",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/102382"
+      }
+    ],
+    "reproductor": "playlatin"
   },
   {
     "id": "414906",
