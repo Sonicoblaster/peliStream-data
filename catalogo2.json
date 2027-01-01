@@ -24793,7 +24793,7 @@
     "players": [
       {
         "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/serial/4601/1/1",
+        "url": "https://api.movie.lat/tv/4601/1/1",
         "temporada": 1,
         "episodio": 1
       },
@@ -25962,7 +25962,7 @@
         "episodio": 8
       }
     ],
-    "url": "https://playlatinsrc.co/serial/4601/1/1",
+    "url": "https://api.movie.lat/tv/4601/1/1",
     "reproductor": "playlatin"
   }
 ]
