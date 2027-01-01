@@ -188,6 +188,46 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1300926",
+    "tipo": "movie",
+    "titulo": "Angry Birds 3: La Pelicula",
+    "anio": "2016",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+    "posterError": "",
+    "sinopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+    "generos": [
+      "animation",
+      "adventure",
+      "comedy",
+      "family",
+      "science fiction"
+    ],
+    "director": "John Rice",
+    "reparto": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Emma Myers",
+      "Walker Scobell",
+      "Danny McBride",
+      "Marcello Hernández",
+      "Tim Robinson",
+      "Anna Cathcart"
+    ],
+    "duracion": "1h 36m",
+    "trailer": "-EFxXA0mPII",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1300926",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1300926"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "153518",
     "tipo": "movie",
     "titulo": "Angry Birds: La película",
@@ -1162,6 +1202,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/68721"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1260649",
+    "tipo": "movie",
+    "titulo": "Jumanji: Mundo abierto",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+    "posterError": "",
+    "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "generos": [
+      "adventure",
+      "comedy",
+      "fantasy",
+      "action"
+    ],
+    "director": "Jake Kasdan",
+    "reparto": [
+      "Dwayne Johnson",
+      "Kevin Hart",
+      "Jack Black",
+      "Karen Gillan",
+      "Alex Wolff",
+      "Morgan Turner",
+      "Madison Iseman",
+      "Ser'Darius Blain"
+    ],
+    "duracion": "2h 1m",
+    "trailer": "ynYeK7nVE3U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1260649",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1260649"
       }
     ],
     "reproductor": "playlatin"
