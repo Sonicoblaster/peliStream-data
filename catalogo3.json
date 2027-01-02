@@ -23677,6 +23677,176 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "19885",
+    "tipo": "tv",
+    "titulo": "Sherlock",
+    "anio": "2010",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+    "posterError": "",
+    "sinopsis": "En esta renovada versión de las historias de misterio de Arthur Conan Doyle, el excéntrico detective merodea por las calles del Londres de hoy en día en busca de pistas.",
+    "generos": [
+      "crime",
+      "drama",
+      "mystery"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "1h 29m",
+    "trailer": "rxHtCf2q9GI",
+    "temporadas": [],
+    "episodios": [
+      {
+        "temporada": 1,
+        "episodio": 1,
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/1?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 1,
+        "episodio": 2,
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/2?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 1,
+        "episodio": 3,
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/3?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 2,
+        "episodio": 1,
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/1?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 2,
+        "episodio": 2,
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/2?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 2,
+        "episodio": 3,
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/3?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 3,
+        "episodio": 1,
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/1?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 3,
+        "episodio": 2,
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/2?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 3,
+        "episodio": 3,
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/3?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 4,
+        "episodio": 1,
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/1?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 4,
+        "episodio": 2,
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/2?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      },
+      {
+        "temporada": 4,
+        "episodio": 3,
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/3?color=0ea5e9&lang=LAT",
+        "servidor": "movimaster"
+      }
+    ],
+    "players": [
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/1?color=0ea5e9&lang=LAT",
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/2?color=0ea5e9&lang=LAT",
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/1/3?color=0ea5e9&lang=LAT",
+        "temporada": 1,
+        "episodio": 3
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/1?color=0ea5e9&lang=LAT",
+        "temporada": 2,
+        "episodio": 1
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/2?color=0ea5e9&lang=LAT",
+        "temporada": 2,
+        "episodio": 2
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/2/3?color=0ea5e9&lang=LAT",
+        "temporada": 2,
+        "episodio": 3
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/1?color=0ea5e9&lang=LAT",
+        "temporada": 3,
+        "episodio": 1
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/2?color=0ea5e9&lang=LAT",
+        "temporada": 3,
+        "episodio": 2
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/3/3?color=0ea5e9&lang=LAT",
+        "temporada": 3,
+        "episodio": 3
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/1?color=0ea5e9&lang=LAT",
+        "temporada": 4,
+        "episodio": 1
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/2?color=0ea5e9&lang=LAT",
+        "temporada": 4,
+        "episodio": 2
+      },
+      {
+        "servidor": "movimaster",
+        "url": "https://api.moviemaster.lat/e/TV/19885/4/3?color=0ea5e9&lang=LAT",
+        "temporada": 4,
+        "episodio": 3
+      }
+    ],
+    "url": "https://api.moviemaster.lat/e/TV/19885/1/1?color=0ea5e9&lang=LAT",
+    "reproductor": "movimaster"
+  },
+  {
     "id": "107113",
     "tipo": "tv",
     "titulo": "Solo asesinatos en el edificio",
